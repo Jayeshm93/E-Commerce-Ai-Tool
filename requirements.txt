@@ -1,0 +1,14 @@
+streamlit
+pandas
+pandasql==0.7.3
+python-dotenv==1.0.1
+groq>=0.9.0
+# semantic-router[local]
+semantic-router==0.0.27
+chromadb
+sentence_transformers
+
+###
+transformers
+torch
+
